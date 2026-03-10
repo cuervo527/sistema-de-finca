@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Finca</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #fdf6e3, #f4e1c6); /* tonos cálidos */
+      color: #333;
+    }
+
+    header {
+      background-color: #8b5e3c; /* marrón tierra */
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background-color: #d9a066; /* naranja cálido */
+      padding: 0.8rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    nav a:hover {
+      color: #4a7c59; /* verde natural */
+      transform: scale(1.1);
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      background-color: #fff8f0;
+      border: 1px solid #e0c097;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #8b5e3c;
+      border-bottom: 2px solid #d9a066;
+      padding-bottom: 0.5rem;
+    }
+
+    article {
+      background-color: #fef3e2;
+      border: 1px solid #e0c097;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-top: 1rem;
+      transition: transform 0.2s;
+    }
+
+    article:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+    }
+
+    h3 {
+      color: #4a7c59;
+      margin-top: 0;
+    }
+
+    footer {
+      background-color: #8b5e3c;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Finca</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#registro">Registro</a></li>
+      <li><a href="#reportes">Reportes</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="registro">
+      <h2>Registro diario</h2>
+      
+      <article>
+        <h3>Vaca #1</h3>
+        <p>Producción de leche: 12 litros</p>
+        <p>Estado de salud: Bueno</p>
+      </article>
+
+      <article>
+        <h3>Vaca #2</h3>
+        <p>Producción de leche: 9 litros</p>
+        <p>Estado de salud: Regular</p>
+      </article>
+    </section>
+
+    <section id="reportes">
+      <h2>Reporte semanal</h2>
+      <p>Producción total: 150 litros</p>
+      <p>Observaciones: Se recomienda mejorar la alimentación.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Finca La Esperanza - Vereda corazal, Santa Bárbara</p>
+    <p>Contacto: fincaesperanza@example.com</p>
+  </footer>
+</body>
+</html>
